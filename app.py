@@ -8,6 +8,9 @@ lop = [
 
 
 def dang_ky(ma_lop, ma_sv):
+    if not ma_lop or not ma_sv:
+        return False
+    
     for item in lop:
         if item["ma"] == ma_lop:
             if ma_sv in item["ds_sv"]:
