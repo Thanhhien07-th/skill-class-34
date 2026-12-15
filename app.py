@@ -23,7 +23,12 @@ def dang_ky(ma_lop, ma_sv):
 
 
 def xem_lop():
-    pass
+    tong_hoc_phi = 0
+    for l in lop:
+        so_sv = len(l["ds_sv"])
+        print(f"[{l['ma']}] {l['ten']} - Đã đăng ký: {so_sv}/{l['si_so']}")
+        tong_hoc_phi += so_sv * HOC_PHI
+    return tong_hoc_phi
 
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
